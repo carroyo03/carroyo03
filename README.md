@@ -18,7 +18,8 @@ AI Systems Engineer at KPMG, building scalable data pipelines and deploying AI s
 - Engineered event-driven ETL workflows on Azure (Functions + Logic Apps), cutting processing latency by **90%** (20min → <2min) for banking & automotive clients
 - Led transition from static RPA to autonomous **AI Agents** for complex business process automation
 - Built a high-performance **LLM ETL pipeline** (Mistral-7B + 4-bit NF4 quantization + batch processing) — 6 docs × 58 dynamic columns in 9.3 min on a single T4 GPU
-- AWS Certified Cloud Practitioner · Currently: **predictive modelling on auction markets** + XAI
+- AWS Certified Cloud Practitioner
+- Currently: **predictive modelling on auction markets** + XAI
 
 ---
 
