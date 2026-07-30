@@ -1,132 +1,53 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e87a,100:007a3d&height=240&section=header&text=Carlos%20Arroyo&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=AI%20Systems%20Engineer%20%7C%20ML%20Engineer%20%7C%20Computer%20Scientist&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:315cff,100:07142e&height=220&section=header&text=Carlos%20Arroyo&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Applied%20AI%20Scientist%20%7C%20LLM%20Systems%20%7C%20DataOps&descSize=20&descAlignY=58&descColor=c9d4ff&animation=fadeIn" width="100%"/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-315CFF?style=flat-square&logo=vercel&logoColor=white)](https://carlos-arroyo-portfolio-chi.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlosarroyolorenzo)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cgarroyolorenzo@gmail.com)
 </div>
 
-<div align="center">
+## About
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlosarroyolorenzo) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cgarroyolorenzo@gmail.com)
+Applied AI and DataOps engineer at KPMG, focused on building practical systems that turn imperfect data into reliable, measurable decisions. I combine applied ML, LLM workflows, document intelligence and reproducible cloud delivery.
 
-</div>
+- Modernising regulated-document workflows from RPA to Alteryx and APIs, reducing categorisation and SharePoint traceability runs from around **9 hours to minutes**.
+- Building ETL and document-processing workflows for Azure and Microsoft Fabric, including asynchronous calls, retries and concurrency for API-constrained processes.
+- MSc in AI & Big Data Science at Universidad de Navarra; BSc in Computer Science at CUNEF, with the Best Academic Record Award and Talent Scholarship.
 
----
+## Focus
 
-### About
+`Applied ML` · `LLM systems & RAG` · `NLP & entity graphs` · `MLOps & CI/CD` · `DataOps & ETL` · `Cloud delivery`
 
-AI Systems Engineer at KPMG, building scalable data pipelines and deploying AI solutions on Azure. MSc in AI & Big Data at the University of Navarra (class representative). BSc Computer Science graduate with the Best Academic Record Award at CUNEF (8.34/10 avg, talent scholarship since 2021).
+## Selected work
 
-**What I work on:**
-- Engineered event-driven ETL workflows on Azure (Functions + Logic Apps), cutting processing latency by **90%** (20min → <2min) for banking & automotive clients
-- Led transition from static RPA to autonomous **AI Agents** for complex business process automation
-- Built a high-performance **LLM ETL pipeline** (Mistral-7B + 4-bit NF4 quantization + batch processing) — 6 docs × 58 dynamic columns in 9.3 min on a single T4 GPU
-- AWS Certified Cloud Practitioner
-- Currently: **predictive modelling on auction markets** + XAI
+| Project | What I built | Stack |
+| --- | --- | --- |
+| [Predictive modelling for thoroughbred auctions](https://github.com/carroyo03/tfm-tattersalls) | MSc thesis across 26,000+ auction lots. Temporal validation, leakage prevention, ensembles, MLflow tracking and SHAP; improved RMSE by 14.5% over the hedonic baseline. | Python · scikit-learn · XGBoost · CatBoost · LightGBM · Optuna · MLflow · SHAP |
+| [Multi-domain RAG with evaluation and guardrails](https://github.com/AlberCC/RAG_project) | RAG with ChromaDB, semantic chunking, LLM re-ranking, conversational memory, BOE API ingestion, LLM-as-Judge evaluation and input/relevance guardrails. | Python · ChromaDB · Gemini API · Ollama · Streamlit |
+| [NLP & entity-graph analysis for the 23-F corpus](https://github.com/carroyo03/project-23f) | NER, entity canonicalisation, paragraph-level co-occurrence graph, centrality and Louvain community detection over declassified documents. | Python · spaCy · NetworkX · Louvain · Gephi |
+| [Dynamic ETL with local LLMs](https://github.com/carroyo03/dynamic-etl-with-llms) | Fault-tolerant PDF-to-JSON extraction using NF4-quantised Mistral-7B, parallel inference and entity normalisation. | Python · Transformers · Mistral-7B · Hugging Face · pdfplumber |
+| [Football-player entity resolution & profiling](https://github.com/carroyo03/fc-players-stats) | Reconciled 2,400 heterogeneous player records and profiled positions with fuzzy matching, contextual signals, SMOTE and leakage-aware model selection. | Python · RapidFuzz · scikit-learn · GridSearchCV |
 
----
+## Delivery & analytics
 
-### Projects
+- **MLOps & cloud:** MLflow, Docker, GitHub Actions, Azure DevOps, unit and smoke testing, Azure Functions, Blob Storage and Key Vault.
+- **Data engineering:** Python, SQL, Alteryx, Microsoft Fabric, Pandas, Polars, REST APIs and document processing.
+- **Visual analytics:** Power BI and Tableau; dashboard work on Valencia tourism/Airbnb investment, including occupancy, pricing, revenue and district-level supply analysis.
 
-<table>
-<tr>
-<td valign="top">
+## Toolkit
 
-**[⚡ Dynamic ETL Pipeline with LLMs](https://github.com/carroyo03/dynamic-etl-with-llms)**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,docker,azure,fastapi,postgres,mongodb,githubactions&theme=dark" alt="Core technologies" />
+</p>
 
-High-performance ETL pipeline extracting structured data from unstructured PDFs using Mistral-7B. Engineered for constrained GPU environments: 4-bit NF4 quantization (~5GB VRAM), refactored from N sequential calls to a 2-call batch GPU strategy, robust JSON parser hunting through noisy LLM outputs, `difflib` column normalization.
+`LangChain` · `LangGraph` · `RAG` · `ChromaDB` · `Transformers` · `spaCy` · `NetworkX` · `MLflow` · `Alteryx` · `Power BI` · `Tableau`
 
-**Result:** 6 docs → 58 dynamic columns in 9.3 min on a single T4 GPU.
+## Languages
 
-`Python` `PyTorch` `HuggingFace` `Mistral-7B` `bitsandbytes` `NF4 quantization`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[🐴 Tattersalls Auction Price Predictor](https://github.com/carroyo03/tfm-tattersalls)**
-
-MSc thesis. End-to-end predictive modelling on 26,076 horse auction records (Tattersalls Autumn HiT Sale, 2009–2025). Two-stage architecture: sale outcome classification (4-class) + log-price regression, with strict temporal train/test validation to prevent leakage across market cycles.
-
-Key EDA findings: catalogue day drives a 3.4× price gap (p<0.0001), 60% market shift over 15 years, log-normal price distribution. Modelling in progress.
-
-`Python` `pandas` `numpy` `matplotlib` `rapidfuzz` `scikit-learn` *(modelling phase)*
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[⚽ FC Players Stats — Entity Resolution + Position Modelling](https://github.com/carroyo03/fc-players-stats)**
-
-End-to-end ML pipeline over heterogeneous football datasets. Solves cross-source entity resolution (fuzzy multi-signal matching on name + club + nationality, with LLM-assisted disambiguation as fallback tier) then trains a position classifier on per-90 normalized features with leakage-aware preprocessing, Grid Search CV, and class imbalance handling via oversampling.
-
-`Python` `scikit-learn` `rapidfuzz` `Google Gemini API` `pandas` `matplotlib`
-
-</td>
-</tr>
-</table>
-
----
-
-### Stack
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,ts,java,bash,r&theme=dark" alt="Languages"/>
-
-**AI / ML & MLOps**
-
-<img src="https://skillicons.dev/icons?i=pytorch,docker,azure,aws&theme=dark" alt="AI/ML/Cloud"/>
-<br/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="HuggingFace"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=python&logoColor=white" alt="Matplotlib"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,spring,postgres,mysql,mongodb,prisma&theme=dark" alt="Backend & Databases"/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend"/>
-
----
-
-### Languages
-
-🇬🇧 **English** &nbsp; ![Full Professional](https://img.shields.io/badge/-Full%20Professional-success?style=flat-square) <br/>
-🇪🇸 **Spanish** &nbsp; ![Native](https://img.shields.io/badge/-Native-brightgreen?style=flat-square) <br/>
-🇫🇷 **French** &nbsp; ![Elementary](https://img.shields.io/badge/-Elementary-critical?style=flat-square) <br/>
-
----
-
-### GitHub Stats
+Spanish (native) · English (professional) · French and Portuguese (elementary)
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=carroyo03&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carroyo03&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=carroyo03&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
-### Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=carroyo03&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e87a,100:007a3d&height=120&section=footer" width="100%"/>
+  <a href="https://carlos-arroyo-portfolio-chi.vercel.app">Portfolio</a> ·
+  <a href="https://linkedin.com/in/carlosarroyolorenzo">LinkedIn</a> ·
+  <a href="mailto:cgarroyolorenzo@gmail.com">Email</a>
 </div>
