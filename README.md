@@ -27,6 +27,7 @@ Applied AI and DataOps engineer at KPMG, focused on building practical systems t
 | [NLP & entity-graph analysis for the 23-F corpus](https://github.com/carroyo03/project-23f) | NER, entity canonicalisation, paragraph-level co-occurrence graph, centrality and Louvain community detection over declassified documents. | Python · spaCy · NetworkX · Louvain · Gephi |
 | [Dynamic ETL with local LLMs](https://github.com/carroyo03/dynamic-etl-with-llms) | Fault-tolerant PDF-to-JSON extraction using NF4-quantised Mistral-7B, parallel inference and entity normalisation. | Python · Transformers · Mistral-7B · Hugging Face · pdfplumber |
 | [Football-player entity resolution & profiling](https://github.com/carroyo03/fc-players-stats) | Reconciled 2,400 heterogeneous player records and profiled positions with fuzzy matching, contextual signals, SMOTE and leakage-aware model selection. | Python · RapidFuzz · scikit-learn · GridSearchCV |
+| [Parallel Particle Swarm Optimisation](https://github.com/carroyo03/parallelpso) | Experimental PSO implementation and benchmark suite comparing PySwarms, threading, asyncio and C++/OpenMP execution paths across standard objective functions. | Python · NumPy · asyncio · C++ · OpenMP · pytest |
 
 ## Delivery & analytics
 
