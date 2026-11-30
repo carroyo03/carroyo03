@@ -8,7 +8,7 @@
 
 ## About
 
-Applied AI and DataOps engineer at KPMG, focused on building practical systems that turn imperfect data into reliable, measurable decisions. I combine applied ML, LLM workflows, document intelligence and reproducible cloud delivery.
+Applied AI and DataOps Engineer, focused on building practical systems that turn imperfect data into reliable, measurable decisions. I combine applied ML, LLM workflows, document intelligence and reproducible cloud delivery.
 
 - Modernising regulated-document workflows from RPA to Alteryx and APIs, reducing categorisation and SharePoint traceability runs from around **9 hours to minutes**.
 - Building ETL and document-processing workflows for Azure and Microsoft Fabric, including asynchronous calls, retries and concurrency for API-constrained processes.
